@@ -5,27 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="MobInspect Help Center - Get answers to frequently asked questions, user guides, and troubleshooting tips.">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0a0a0f">
+  <meta name="theme-color" content="#1e1e2e">
   <link rel="canonical" href="https://orkoms2.github.io/mobinspect-web/help.html">
 
   <title>Help & Support - MobInspect</title>
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Styles -->
   <link rel="stylesheet" href="assets/css/styles.css">
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="apple-touch-icon" href="assets/images/logo.png">
 </head>
 <body>
-  <!-- Animated Background Orbs -->
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
 
   <!-- Navigation -->
   <nav class="navbar scrolled">
@@ -71,21 +65,18 @@
   <!-- Quick Links Section -->
   <section class="content-section" style="padding-top: 0;">
     <div class="container">
-      <div class="features-grid" style="margin-bottom: var(--spacing-lg);">
+      <div class="features-grid" style="margin-bottom: var(--space-lg);">
         <a href="#getting-started" class="feature-card" style="text-decoration: none;">
-          <div class="feature-icon">🚀</div>
           <h3>Getting Started</h3>
           <p>Learn the basics of using MobInspect and perform your first security scan.</p>
         </a>
 
         <a href="#faq" class="feature-card" style="text-decoration: none;">
-          <div class="feature-icon">❓</div>
           <h3>FAQ</h3>
           <p>Find quick answers to the most frequently asked questions.</p>
         </a>
 
         <a href="#troubleshooting" class="feature-card" style="text-decoration: none;">
-          <div class="feature-icon">🔧</div>
           <h3>Troubleshooting</h3>
           <p>Solve common issues and get your scans working smoothly.</p>
         </a>
@@ -96,8 +87,7 @@
   <!-- Getting Started Section -->
   <section class="content-section" id="getting-started">
     <div class="container">
-      <div class="section-header" style="text-align: left; max-width: 100%;">
-        <span class="section-tag">Guides</span>
+      <div class="section-header">
         <h2>Getting Started</h2>
       </div>
 
@@ -111,12 +101,7 @@
           <li><strong>Notification Permission:</strong> Optional, but recommended for scan completion alerts</li>
         </ul>
 
-        <!-- IMAGE PROMPT: A screenshot showing Android permission dialog for storage access with MobInspect branding. Dark theme, show "Allow" button highlighted. Include the app icon and clear permission explanation text. Size: 400x300px -->
-        <img src="assets/images/permission-dialog.png" alt="Android Permission Dialog" style="width: 100%; max-width: 400px; border-radius: var(--radius-md);">
-        <!-- <div class="image-placeholder">
-          <div class="image-placeholder-icon">📱</div>
-          <p><strong>IMAGE PROMPT:</strong> Android permission dialog for storage access with MobInspect branding. Dark theme, "Allow" button highlighted, app icon visible. Size: 400x300px</p>
-        </div> -->
+        <img src="assets/images/permission-dialog.png" alt="Android Permission Dialog" style="width: 100%; max-width: 400px; border-radius: var(--radius-inner);">
 
         <h3>Step 2: Select an APK File</h3>
         <p>Tap the scan button on the home screen and choose how you want to select an APK:</p>
@@ -149,10 +134,10 @@
 
         <h3>Risk Score Interpretation</h3>
         <ul>
-          <li><strong style="color: #00ff88;">0-30 (Low Risk):</strong> App appears safe. No significant threats detected.</li>
-          <li><strong style="color: #ffb800;">31-60 (Medium Risk):</strong> Some concerns found. Review the detailed findings.</li>
-          <li><strong style="color: #ff6b6b;">61-80 (High Risk):</strong> Significant issues detected. Exercise caution.</li>
-          <li><strong style="color: #ff3366;">81-100 (Critical Risk):</strong> Severe threats found. Do not install this app.</li>
+          <li><strong style="color: var(--color-success);">0-30 (Low Risk):</strong> App appears safe. No significant threats detected.</li>
+          <li><strong style="color: var(--color-accent-2);">31-60 (Medium Risk):</strong> Some concerns found. Review the detailed findings.</li>
+          <li><strong style="color: var(--color-error);">61-80 (High Risk):</strong> Significant issues detected. Exercise caution.</li>
+          <li><strong style="color: var(--color-error);">81-100 (Critical Risk):</strong> Severe threats found. Do not install this app.</li>
         </ul>
 
         <h3>AI Detection Layers</h3>
@@ -165,9 +150,9 @@
 
         <h3>Permission Risk Levels</h3>
         <ul>
-          <li><strong style="color: #00ff88;">Safe:</strong> Standard permissions with minimal privacy impact</li>
-          <li><strong style="color: #ffb800;">Moderate:</strong> Permissions that could affect privacy if misused</li>
-          <li><strong style="color: #ff3366;">Dangerous:</strong> High-risk permissions that require careful consideration</li>
+          <li><strong style="color: var(--color-success);">Safe:</strong> Standard permissions with minimal privacy impact</li>
+          <li><strong style="color: var(--color-accent-2);">Moderate:</strong> Permissions that could affect privacy if misused</li>
+          <li><strong style="color: var(--color-error);">Dangerous:</strong> High-risk permissions that require careful consideration</li>
         </ul>
       </div>
 
@@ -202,7 +187,6 @@
         </ul>
       </div>
 
-    <!-- Security Tools Guide -->
       <div class="content-card">
         <h2>Security Tools</h2>
         <p>MobInspect includes several advanced security tools accessible from Settings &gt; Security Tools:</p>
@@ -252,7 +236,6 @@
         </ul>
       </div>
 
-      <!-- Language & Theme -->
       <div class="content-card">
         <h2>Language & Theme Settings</h2>
 
@@ -268,7 +251,6 @@
         <p>Choose between System (auto), Light, or Dark themes in Settings &gt; Appearance &gt; Theme.</p>
       </div>
 
-      <!-- MASVS & Scoring -->
       <div class="content-card">
         <h2>MASVS Compliance & Scoring</h2>
 
@@ -295,8 +277,7 @@
   <!-- FAQ Section -->
   <section class="content-section" id="faq">
     <div class="container">
-      <div class="section-header" style="text-align: left; max-width: 100%;">
-        <span class="section-tag">FAQ</span>
+      <div class="section-header">
         <h2>Frequently Asked Questions</h2>
       </div>
 
@@ -482,7 +463,7 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-content">
-              <p>No. MobInspect does not collect any analytics, telemetry, or usage data. The app contains no analytics SDKs (no Firebase, no Google Analytics, no crash reporting services). Everything runs 100% offline on your device — we have no way to collect data even if we wanted to.</p>
+              <p>No. MobInspect does not collect any analytics, telemetry, or usage data. The app contains no analytics SDKs (no Firebase, no Google Analytics, no crash reporting services). Everything runs 100% offline on your device - we have no way to collect data even if we wanted to.</p>
             </div>
           </div>
         </div>
@@ -493,8 +474,7 @@
   <!-- Troubleshooting Section -->
   <section class="content-section" id="troubleshooting">
     <div class="container">
-      <div class="section-header" style="text-align: left; max-width: 100%;">
-        <span class="section-tag">Support</span>
+      <div class="section-header">
         <h2>Troubleshooting</h2>
       </div>
 
@@ -567,7 +547,7 @@
       <div class="content-card">
         <h2>Still Need Help?</h2>
         <p>If you couldn't find a solution to your problem, we're here to help!</p>
-        <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap; margin-top: var(--spacing-md);">
+        <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin-top: var(--space-md);">
           <a href="contact.html" class="btn btn-primary">Contact Support</a>
           <a href="mailto:orko.pmo@gmail.com?subject=Support Request" class="btn btn-secondary">orko@mobinspect.com</a>
         </div>
@@ -640,7 +620,6 @@
     </div>
   </footer>
 
-  <!-- Scripts -->
   <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -7,38 +7,32 @@
   <meta name="keywords" content="mobile security, APK scanner, malware detection, Android security, AI security, app scanner, offline scanner, privacy protection, SARIF export, CSV export, MASVS compliance, multi-language, device scan, APK installer, trusted vault, OWASP mobile">
   <meta name="author" content="MobInspect Team">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0a0a0f">
+  <meta name="theme-color" content="#1e1e2e">
   <link rel="canonical" href="https://orkoms2.github.io/mobinspect-web/">
 
-  <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://orkoms2.github.io/mobinspect-web/">
   <meta property="og:title" content="MobInspect - AI-Powered Mobile Security Scanner">
   <meta property="og:description" content="Advanced Offline APK Security Analyzer with on-device AI-powered threat detection for Android apps.">
-  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:image" content="assets/images/hero-phone-scan.png">
   <meta property="og:site_name" content="MobInspect">
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MobInspect - AI-Powered Mobile Security Scanner">
   <meta name="twitter:description" content="Offline APK Security Analyzer with on-device AI-powered threat detection.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:image" content="assets/images/hero-phone-scan.png">
 
   <title>MobInspect - AI-Powered Mobile Security Scanner</title>
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Styles -->
   <link rel="stylesheet" href="assets/css/styles.css">
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="apple-touch-icon" href="assets/images/logo.png">
 
-  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,10 +53,9 @@
   </script>
 </head>
 <body>
-  <!-- Animated Background Orbs -->
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
-  <div class="orb orb-3"></div>
+
+  <a href="#hero" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- Navigation -->
   <nav class="navbar">
@@ -89,644 +82,384 @@
         <li><a href="#download" class="nav-cta">Download</a></li>
       </ul>
 
-      <div class="menu-toggle">
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
-      </div>
+      </button>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
+  <!-- Hero -->
+  <section class="hero" id="hero" data-slot="hero">
+    <div class="hero__scrim"></div>
     <div class="container">
       <div class="hero-content">
         <div class="hero-text">
-          <div class="hero-badge">
-            <span>AI-Powered Security</span>
-          </div>
-          <h1>Protect Your Mobile World</h1>
-          <p class="hero-description">
-            Advanced Offline APK Security Analyzer with on-device AI-powered threat detection. Our 3-layer AI engine scans, analyzes, and protects your Android device from malware, vulnerabilities, and privacy threats.
-          </p>
+          <h1>Know what's inside</h1>
+          <p class="hero-description">Static analysis, malware detection, and privacy auditing for Android APKs. Entirely on-device, zero network access.</p>
           <div class="hero-buttons">
             <a href="#download" class="btn btn-primary">
-              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M17.523 2H6.477C5.768 2 5.5 2.768 5.5 3.477v17.046c0 .709.268 1.477.977 1.477h11.046c.709 0 .977-.768.977-1.477V3.477C18.5 2.768 18.232 2 17.523 2zM12 20c-.553 0-1-.447-1-1s.447-1 1-1 1 .447 1 1-.447 1-1 1zm4.5-4h-9V5h9v11z"/>
-              </svg>
+              <svg aria-hidden="true" class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download Now
             </a>
-            <a href="#features" class="btn btn-secondary">
-              Learn More
-            </a>
+            <a href="#features" class="btn btn-secondary">See features</a>
           </div>
         </div>
-
         <div class="hero-visual">
-          <div class="floating-icons">
-            <div class="floating-icon">🔒</div>
-            <div class="floating-icon">🛡️</div>
-            <div class="floating-icon">🔍</div>
-            <div class="floating-icon">✅</div>
-          </div>
-
-          <div class="phone-mockup">
-            <div class="phone-screen">
-              <div class="phone-notch"></div>
-              <div class="scan-animation">
-                <div class="scan-line"></div>
-              </div>
-
-              <!-- IMAGE PROMPT: A futuristic mobile app interface screenshot showing a security scan in progress. Dark theme with cyan/teal accent colors. Display a circular progress indicator at 67%, scanning animation effects, and a list of security checks being performed (permissions, code analysis, network behavior). Include subtle glowing effects and modern UI elements. Size: 280x560px -->
-              <img src="assets/images/hero-phone-scan.png" alt="MobInspect Security Scan Interface" style="width: 100%; height: 100%; object-fit: cover; border-radius: 32px;">
-              <div class="image-placeholder" style="height: 100%; border: none; background: linear-gradient(180deg, #0a0a0f 0%, #1a1a25 50%, #0a0a0f 100%);">
-                <div class="image-placeholder-icon">📱</div>
-                <p><strong>IMAGE PROMPT:</strong> Futuristic mobile app interface showing security scan at 67% progress. Dark theme with cyan accents, circular progress indicator, scanning animations, and list of security checks. Size: 280x560px</p>
-              </div>
-            </div>
+          <div class="product-frame">
+            <img src="assets/images/hero-phone-scan.png" alt="MobInspect scanning an APK">
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Stats Section -->
+  <!-- Stats -->
   <section class="stats">
     <div class="container">
       <div class="stats-grid">
         <div class="stat-item">
-          <div class="stat-number">40+</div>
-          <div class="stat-label">Vulnerability Patterns</div>
+          <div class="stat-number" data-target="200">200+</div>
+          <div class="stat-label">Threats detected</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number">3</div>
-          <div class="stat-label">AI Detection Layers</div>
+          <div class="stat-number" data-target="3">3</div>
+          <div class="stat-label">AI detection layers</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number">12</div>
-          <div class="stat-label">Analysis Tabs</div>
+          <div class="stat-number" data-target="0">0</div>
+          <div class="stat-label">Data sent to servers</div>
         </div>
         <div class="stat-item">
-          <div class="stat-number">4</div>
-          <div class="stat-label">Export Formats</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number">7</div>
-          <div class="stat-label">Languages</div>
+          <div class="stat-number" data-target="7">7</div>
+          <div class="stat-label">Languages supported</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Features Section -->
-  <section class="features" id="features">
+  <!-- Feature spotlights -->
+  <section class="section-pad" id="features">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Features</span>
-        <h2>Advanced Security at Your Fingertips</h2>
-        <p>MobInspect combines cutting-edge AI technology with comprehensive security analysis to keep your device safe.</p>
+        <h2>What it does</h2>
+        <p>AI-powered security analysis, entirely on your phone.</p>
       </div>
 
-      <div class="features-grid">
-        <!-- Feature 1: 3-Layer AI Detection -->
-        <div class="feature-card">
-          <div class="feature-icon">🧠</div>
-          <h3>3-Layer AI Detection Engine</h3>
-          <p>Our proprietary detection system combines Machine Learning (TensorFlow Lite), Rule-Based signature matching, and Heuristic Scanning to identify even the most sophisticated threats with explainable verdicts.</p>
+      <div class="spotlights">
+        <!-- Spotlight 1: AI Detection -->
+        <div class="spotlight">
+          <div>
+            <h3>3-layer ensemble detection</h3>
+            <p>Three independent detection methods cross-check every APK and merge into a single safe-or-dangerous verdict. If one layer misses a threat, the others catch it.</p>
+            <details><summary>Technical detail</summary><p>Rule-based signature matching (40% weight, 200+ patterns), TFLite neural network trained on 15,000+ samples (40%), and heuristic anomaly analysis with Shannon entropy scoring (20%). A confidence-aware ensemble scorer merges all three with out-of-distribution detection.</p></details>
+          </div>
+          <div class="spotlight-img">
+            <img src="assets/images/polished-ai-detection.png" alt="AI analysis running three detection layers">
+          </div>
         </div>
 
-        <!-- Feature 2: Real-Time Scanning -->
-        <div class="feature-card">
-          <div class="feature-icon">⚡</div>
-          <h3>Adaptive Scanning Modes</h3>
-          <p>Intelligent scan mode selection based on APK size - Full, Medium, or Light scan. Runs in isolated processes to keep your device responsive during deep analysis.</p>
+        <!-- Spotlight 2: Full Device Scan -->
+        <div class="spotlight reverse">
+          <div>
+            <h3>10-category vulnerability scanner</h3>
+            <p>Checks for leaked secrets, insecure connections, dangerous permissions, and seven more risk categories. Every finding explains what's wrong and how to fix it.</p>
+            <details><summary>Technical detail</summary><p>Hardcoded secrets (CWE-798), SSL/TLS pinning, WebView security, SQL injection, insecure storage, weak cryptography, deep link vulnerabilities, third-party SDK risks, permission analysis, and manifest security. Each finding includes CVSS v3.1 scores, CWE/OWASP classification, and remediation guidance.</p></details>
+          </div>
+          <div class="spotlight-img">
+            <img src="assets/images/polished-device-scan.png" alt="Device scan showing installed apps">
+          </div>
         </div>
 
-        <!-- Feature 3: Permission Analysis -->
-        <div class="feature-card">
-          <div class="feature-icon">🔐</div>
-          <h3>Deep Permission Analysis</h3>
-          <p>Analyze 60+ Android permissions with risk classification. Identify dangerous permission combinations and get clear explanations of privacy implications.</p>
-        </div>
-
-        <!-- Feature 4: Malware Detection -->
-        <div class="feature-card">
-          <div class="feature-icon">🦠</div>
-          <h3>Comprehensive Malware Detection</h3>
-          <p>Detect trojans, ransomware, spyware, adware using 40+ signature patterns. ML-based behavioral analysis catches zero-day threats before they're catalogued.</p>
-        </div>
-
-        <!-- Feature 5: Code Analysis -->
-        <div class="feature-card">
-          <div class="feature-icon">🔬</div>
-          <h3>Static Code Analysis</h3>
-          <p>Detect hardcoded secrets, SQL injection, insecure WebViews, weak cryptography, and 30+ vulnerability patterns. All findings mapped to CWE/OWASP standards.</p>
-        </div>
-
-        <!-- Feature 6: Privacy Score -->
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <h3>Risk Scoring (A-F Grades)</h3>
-          <p>Get an instant security score from 0-100 with letter grades. 11 detailed analysis tabs covering every security aspect of your apps.</p>
-        </div>
-
-        <!-- Feature 7: Tracker Detection -->
-        <div class="feature-card">
-          <div class="feature-icon">👁️</div>
-          <h3>Tracker & Analytics Detection</h3>
-          <p>Identify embedded tracking SDKs - Google Analytics, Firebase, Facebook, Adjust, and more. Know exactly who's collecting your data.</p>
-        </div>
-
-        <!-- Feature 8: Certificate Analysis -->
-        <div class="feature-card">
-          <div class="feature-icon">📜</div>
-          <h3>Certificate Chain Analysis</h3>
-          <p>Full X.509 certificate validation, signature scheme verification (v1, v2, v3), weak algorithm detection, and certificate fingerprint comparison.</p>
-        </div>
-
-        <!-- Feature 9: Privacy Leak Detection -->
-        <div class="feature-card">
-          <div class="feature-icon">🔓</div>
-          <h3>Privacy Leak Detection</h3>
-          <p>Detect IMEI access, location tracking, contact access, clipboard monitoring, and sensitive data logging. Protect your personal information.</p>
-        </div>
-
-        <!-- Feature 10: Multi-Format Export -->
-        <div class="feature-card">
-          <div class="feature-icon">📤</div>
-          <h3>4-Format Export System</h3>
-          <p>Export reports in PDF, JSON, CSV, and SARIF v2.1.0 formats — individually or in combined pairs (PDF+JSON, PDF+SARIF, SARIF+CSV, CSV+JSON). SARIF enables CI/CD integration with GitHub and Azure DevOps.</p>
-        </div>
-
-        <!-- Feature 11: Report Comparison -->
-        <div class="feature-card">
-          <div class="feature-icon">⚖️</div>
-          <h3>Report Comparison</h3>
-          <p>Compare two APK scans side-by-side. Track permission changes, security improvements, and detect signing key modifications between versions.</p>
-        </div>
-
-        <!-- Feature 12: SBOM Generation -->
-        <div class="feature-card">
-          <div class="feature-icon">📦</div>
-          <h3>SBOM Generation</h3>
-          <p>Generate Software Bill of Materials for compliance. Identify all third-party libraries and dependencies used in the application.</p>
-        </div>
-
-        <!-- Feature 13: Decompilation -->
-        <div class="feature-card">
-          <div class="feature-icon">💻</div>
-          <h3>Decompilation & Source View</h3>
-          <p>Browse DEX classes, explore package hierarchy, and view Smali bytecode. Search and inspect methods for deeper investigation.</p>
-        </div>
-
-        <!-- Feature 14: Background Scanning -->
-        <div class="feature-card">
-          <div class="feature-icon">🔄</div>
-          <h3>Foreground Service Scanning</h3>
-          <p>Scans continue even when app is minimized or screen is off. Real-time progress in status bar notification with ETA calculation.</p>
-        </div>
-
-        <!-- Feature 15: Offline Capable -->
-        <div class="feature-card">
-          <div class="feature-icon">📴</div>
-          <h3>100% Offline Analysis</h3>
-          <p>All analysis runs entirely on-device using TensorFlow Lite. No internet required, no data uploaded - complete privacy protection.</p>
-        </div>
-
-        <!-- Feature 16: OFAC Compliance -->
-        <div class="feature-card">
-          <div class="feature-icon">🌍</div>
-          <h3>OFAC Compliance Check</h3>
-          <p>Detect communication with OFAC-sanctioned countries. Ensure your apps comply with international sanctions regulations.</p>
-        </div>
-
-        <!-- Feature 17: Native Library Analysis -->
-        <div class="feature-card">
-          <div class="feature-icon">⚙️</div>
-          <h3>Native Library Analysis</h3>
-          <p>Analyze .so files for debug symbols, suspicious patterns, and known CVEs. Complete visibility into native code components.</p>
-        </div>
-
-        <!-- Feature 18: Network Security -->
-        <div class="feature-card">
-          <div class="feature-icon">🌐</div>
-          <h3>Network Security Analysis</h3>
-          <p>Analyze network security configurations, SSL pinning implementation, cleartext traffic settings, and discovered endpoints.</p>
-        </div>
-
-        <!-- Feature 19: Full Device Scan -->
-        <div class="feature-card">
-          <div class="feature-icon">📱</div>
-          <h3>Full Device Security Scan</h3>
-          <p>Batch-scan all installed apps in one tap. Verify install sources, detect sideloaded apps, and get a device-level security grade with flagged apps summary.</p>
-        </div>
-
-        <!-- Feature 20: Multi-Language -->
-        <div class="feature-card">
-          <div class="feature-icon">🌍</div>
-          <h3>7-Language Support</h3>
-          <p>Full UI localization in English, Bengali, Hindi, French, Japanese, Arabic, and Spanish — including RTL support. Choose your language on first launch or anytime in Settings.</p>
-        </div>
-
-        <!-- Feature 21: Trusted Apps Vault -->
-        <div class="feature-card">
-          <div class="feature-icon">🔏</div>
-          <h3>Trusted Apps Vault</h3>
-          <p>Lock in a known-good version of any app with SHA-256 checksum verification. Get alerted instantly if the APK is modified or re-signed behind your back.</p>
-        </div>
-
-        <!-- Feature 22: Safe APK Installer -->
-        <div class="feature-card">
-          <div class="feature-icon">🛡️</div>
-          <h3>Safe APK Installer</h3>
-          <p>Scan APK and XAPK files for threats before installing. Get a quick risk score, permission review, and clear warnings — then install with confidence or walk away.</p>
-        </div>
-
-        <!-- Feature 23: Hidden Background Runners -->
-        <div class="feature-card">
-          <div class="feature-icon">👻</div>
-          <h3>Hidden Service Detector</h3>
-          <p>Find apps running silently without a launcher icon — background services, boot receivers, and invisible processes. Useful for detecting stalkerware and spyware.</p>
-        </div>
-
-        <!-- Feature 24: App Source Categories -->
-        <div class="feature-card">
-          <div class="feature-icon">🏪</div>
-          <h3>App Source Categories</h3>
-          <p>See where every installed app came from — Google Play, Samsung Store, Amazon, ADB, or unknown sources. Highlights unverified apps for immediate review.</p>
-        </div>
-
-        <!-- Feature 25: MASVS Compliance -->
-        <div class="feature-card">
-          <div class="feature-icon">✅</div>
-          <h3>OWASP MASVS Compliance</h3>
-          <p>Assess each scanned app against OWASP Mobile Application Security Verification Standard v2.0 with L1 (Standard) and L2 (Defense-in-depth) scoring.</p>
-        </div>
-
-        <!-- Feature 26: Scoring Transparency -->
-        <div class="feature-card">
-          <div class="feature-icon">🧮</div>
-          <h3>Transparent Scoring Matrix</h3>
-          <p>Understand exactly how risk scores are calculated — severity weights, combination multipliers, grade thresholds, and a worked example. No black boxes.</p>
+        <!-- Spotlight 3: Reports & Export -->
+        <div class="spotlight">
+          <div>
+            <h3>Reports, compliance, and export</h3>
+            <p>Get a letter grade (A+ through F) and a plain-English summary. Compare scans across app versions. Export as PDF, JSON, SARIF, or CSV.</p>
+            <details><summary>Technical detail</summary><p>Risk score 0-100, OWASP MASVS L1/L2 compliance scoring, CVSS v3.1 per finding, side-by-side scan comparison, PDF with executive summary, JSON for toolchain integration, SARIF v2.1.0 for GitHub Code Scanning, and CSV for spreadsheet analysis.</p></details>
+          </div>
+          <div class="spotlight-img">
+            <img src="assets/images/polished-reports.png" alt="Security report with risk scores and export options">
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- How It Works Section -->
-  <section class="how-it-works" id="how-it-works">
+  <!-- Verdict Example -->
+  <section class="section-pad-s section-alt" id="verdict">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">How It Works</span>
-        <h2>Security Made Simple</h2>
-        <p>Three easy steps to comprehensive mobile security</p>
+        <h2>What you'll see</h2>
+        <p>Every scan produces a clear verdict with a letter grade and actionable findings.</p>
+      </div>
+
+      <div class="verdict-demo">
+        <div class="verdict-card">
+          <div class="verdict-grade verdict-grade--safe">A</div>
+          <div class="verdict-info">
+            <strong>Signal (com.signal.app)</strong>
+            <span class="verdict-label verdict-label--safe">Safe</span>
+            <p>No threats detected. Strong encryption, minimal permissions, no trackers found.</p>
+          </div>
+        </div>
+        <div class="verdict-card">
+          <div class="verdict-grade verdict-grade--warn">C</div>
+          <div class="verdict-info">
+            <strong>PhotoEditor Pro (com.photo.editor)</strong>
+            <span class="verdict-label verdict-label--warn">3 issues found</span>
+            <p>Cleartext traffic allowed. Accesses contacts and location without clear reason. Contains 4 ad trackers.</p>
+          </div>
+        </div>
+        <div class="verdict-card">
+          <div class="verdict-grade verdict-grade--danger">F</div>
+          <div class="verdict-info">
+            <strong>FlashLight Plus (com.flash.tool)</strong>
+            <span class="verdict-label verdict-label--danger">Dangerous</span>
+            <p>Trojan signature detected. Sends IMEI to remote server. Requests SMS and call log access.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full capabilities -->
+  <section class="section-pad-s section-alt" id="capabilities">
+    <div class="container">
+      <div class="section-header">
+        <h2>Full capabilities</h2>
+        <p>Everything MobInspect analyzes in a single scan.</p>
+      </div>
+
+      <div class="cap-categories">
+        <div class="cap-category">
+          <div class="cap-category-header" style="border-color: var(--color-accent);">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <h3>Threat detection</h3>
+          </div>
+          <ul class="cap-list">
+            <li>Malware detection - 200+ threat patterns, trojans, ransomware, spyware, adware</li>
+            <li>Hardcoded secrets - API keys, AWS credentials, private keys, Firebase configs</li>
+            <li>Hidden service detection - background services, boot receivers, stalkerware</li>
+          </ul>
+          <details class="cap-more"><summary>3 more checks</summary><ul class="cap-list">
+            <li>SQL injection - raw queries, string concatenation in SQL</li>
+            <li>Weak cryptography - DES/RC4/ECB, java.util.Random, weak hashing</li>
+            <li>WebView security - JavaScript interfaces, file access, remote debugging</li>
+          </ul></details>
+        </div>
+
+        <div class="cap-category">
+          <div class="cap-category-header" style="border-color: var(--color-accent-2);">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3>Privacy and tracking</h3>
+          </div>
+          <ul class="cap-list">
+            <li>Permission analysis - dangerous combinations scored by risk</li>
+            <li>Privacy leak detection - IMEI, location, contacts, clipboard access</li>
+            <li>Tracker detection - 18 advertising/analytics SDKs flagged</li>
+          </ul>
+          <details class="cap-more"><summary>3 more checks</summary><ul class="cap-list">
+            <li>SSL/TLS analysis - missing pinning, cleartext traffic</li>
+            <li>Certificate chain analysis - signature scheme v1/v2/v3, re-signing detection</li>
+            <li>Network endpoint extraction - URLs, IPs, and domains embedded in the APK</li>
+          </ul></details>
+        </div>
+
+        <div class="cap-category">
+          <div class="cap-category-header" style="border-color: var(--color-success);">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+            <h3>Reports and compliance</h3>
+          </div>
+          <ul class="cap-list">
+            <li>Risk scoring (A+ through F) - 0 to 100, with per-finding detail</li>
+            <li>Report comparison - side-by-side diffs across APK versions</li>
+            <li>PDF export - executive reports with cover page and charts</li>
+          </ul>
+          <details class="cap-more"><summary>3 more formats</summary><ul class="cap-list">
+            <li>OWASP MASVS v2.0 compliance - L1 and L2 scoring</li>
+            <li>SBOM generation - Software Bill of Materials for third-party libraries</li>
+            <li>SARIF v2.1.0 - GitHub Code Scanning and CI/CD pipeline integration</li>
+          </ul></details>
+        </div>
+
+        <div class="cap-category">
+          <div class="cap-category-header" style="border-color: var(--color-dusk);">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            <h3>Device and tools</h3>
+          </div>
+          <ul class="cap-list">
+            <li>Full device batch scan - every installed app, including split APK merge</li>
+            <li>Zero network access - no INTERNET permission in release builds</li>
+            <li>7-language support - EN, BN, HI, FR, JA, AR (RTL), ES</li>
+          </ul>
+          <details class="cap-more"><summary>6 more tools</summary><ul class="cap-list">
+            <li>App source categories - Play Store, Samsung, Amazon, ADB, unknown origins</li>
+            <li>APK Checksum Vault - trust and verify by SHA-256 hash</li>
+            <li>Decompilation viewer - browse DEX classes, search Smali bytecode</li>
+            <li>Native library analysis - .so files, OpenSSL/libcurl/libwebp CVEs</li>
+            <li>Adaptive scan modes - auto-adjusts depth by APK size and device RAM</li>
+            <li>Encrypted scan history - AES-256, up to 100 historical scans</li>
+          </ul></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section-pad" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2>Three steps</h2>
+        <p>Select, scan, review.</p>
       </div>
 
       <div class="steps-container">
         <div class="step">
           <div class="step-number">1</div>
           <div class="step-content">
-            <h3>Select Your App</h3>
-            <p>Choose any APK file from your device or browse installed applications. MobInspect can analyze any Android application regardless of its source.</p>
-
-            <!-- IMAGE PROMPT: A modern UI showing a file selection interface with APK files listed. Dark theme with subtle grid background. Show file icons, app names, file sizes, and a glowing "Select" button. Include a search bar and filter options. Size: 600x400px -->
-            <img src="assets/images/step1-file-selection.png" alt="APK File Selection Interface" style="width: 100%; border-radius: var(--radius-md);">
-              <!-- <img src="assets/images/2.jpg" alt="APK File Selection Interface" style="width: 100%; border-radius: var(--radius-md);"> -->
-            <!-- <div class="image-placeholder">
-              <div class="image-placeholder-icon">📂</div>
-              <p><strong>IMAGE PROMPT:</strong> Modern dark-themed file selection UI showing APK files list with icons, names, sizes, search bar, and glowing "Select" button. Size: 600x400px</p>
-            </div> -->
+            <div class="step-text">
+              <h3>Select your target</h3>
+              <p>Pick any installed app, browse an APK from storage, or scan every app on the device at once.</p>
+            </div>
+            <img src="assets/images/polished-step1.png" alt="APK file selection interface">
           </div>
         </div>
 
         <div class="step">
           <div class="step-number">2</div>
           <div class="step-content">
-            <h3>AI-Powered Analysis</h3>
-            <p>Our 3-layer detection engine performs comprehensive analysis: Machine Learning for pattern recognition, Rule-Based detection for known threats, and Heuristic analysis for suspicious behaviors.</p>
-
-            <!-- IMAGE PROMPT: A futuristic visualization of AI analysis in progress. Show three interconnected neural network-style layers labeled ML, Rules, and Heuristic. Include scanning beams, data flow animations, and a progress bar. Dark background with cyan and purple glowing elements. Size: 600x400px -->
-            <img src="assets/images/step2-ai-analysis.png" alt="AI Analysis Visualization" style="width: 100%; border-radius: var(--radius-md);">
-             <!-- <img src="assets/images/3.png" alt="AI Analysis Visualization" style="width: 100%; border-radius: var(--radius-md);"> -->
-            <!-- <div class="image-placeholder">
-              <div class="image-placeholder-icon">🔍</div>
-              <p><strong>IMAGE PROMPT:</strong> Futuristic AI analysis visualization with three neural network layers (ML, Rules, Heuristic), scanning beams, data flow, progress bar. Dark theme with cyan/purple glow. Size: 600x400px</p>
-            </div> -->
+            <div class="step-text">
+              <h3>AI analysis</h3>
+              <p>Three detection layers run on your device. The scan adapts to APK size and available memory - no cloud, no waiting.</p>
+            </div>
+            <img src="assets/images/polished-step2.png" alt="AI analysis running">
           </div>
         </div>
 
         <div class="step">
           <div class="step-number">3</div>
           <div class="step-content">
-            <h3>Get Detailed Results</h3>
-            <p>Receive a comprehensive security report with risk scores, detected threats, permission analysis, and actionable recommendations. Save reports for future reference.</p>
-
-            <!-- IMAGE PROMPT: A sleek security report dashboard showing a risk score gauge (displaying 23/100 as safe), threat summary cards, permission breakdown chart, and recommendation list. Dark futuristic theme with green/cyan indicating safe status. Size: 600x400px -->
-            <img src="assets/images/step3-security-report.png" alt="Security Report Dashboard" style="width: 100%; border-radius: var(--radius-md);">
-            <!-- <img src="assets/images/4.png" alt="Security Report Dashboard" style="width: 100%; border-radius: var(--radius-md);"> -->
-            <!-- <div class="image-placeholder">
-              <div class="image-placeholder-icon">📊</div>
-              <p><strong>IMAGE PROMPT:</strong> Security report dashboard with risk score gauge (23/100), threat summary cards, permission chart, recommendations. Dark theme with green/cyan safe indicators. Size: 600x400px</p>
-            </div> -->
+            <div class="step-text">
+              <h3>Review and export</h3>
+              <p>A clear safety grade from A+ to F, with an explanation of every finding and what to do about it. Export or share the report.</p>
+            </div>
+            <img src="assets/images/polished-step3.png" alt="Security report with scores">
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- AI Analysis Deep Dive -->
-  <section class="features" id="ai-analysis">
+  <!-- AI Detection Engine -->
+  <section class="section-pad-s section-alt" id="ai-analysis">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">AI Technology</span>
-        <h2>3-Layer Detection Engine</h2>
-        <p>Understanding our advanced AI-powered security analysis</p>
+        <h2>How the detection works</h2>
+        <p>Three independent layers score every APK and vote on a final verdict. If one misses a threat, the others catch it.</p>
       </div>
 
-      <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
-        <div class="feature-card" style="border-top: 3px solid #00f5ff;">
-          <div class="feature-icon" style="background: rgba(0, 245, 255, 0.1); border-color: #00f5ff;">🤖</div>
-          <h3>Machine Learning Layer</h3>
-          <p>Trained on millions of malware samples, our ML models recognize complex patterns and behaviors that traditional scanners miss. Continuously updated to detect emerging threats.</p>
-          <ul style="margin-top: 1rem; color: var(--text-secondary); font-size: 0.9rem;">
-            <li>Pattern recognition</li>
-            <li>Behavioral analysis</li>
-            <li>Anomaly detection</li>
+      <div class="ai-layers">
+        <div class="ai-layer ai-layer--ml">
+          <h3>Machine learning (40%)</h3>
+          <p>TFLite MLP neural network with INT8 quantization, trained on 15,000+ malware and benign APK samples.</p>
+          <ul>
+            <li>137-feature binary vector extraction</li>
+            <li>Out-of-distribution detection</li>
+            <li>Confidence-calibrated verdicts</li>
           </ul>
         </div>
 
-        <div class="feature-card" style="border-top: 3px solid #b24bf3;">
-          <div class="feature-icon" style="background: rgba(178, 75, 243, 0.1); border-color: #b24bf3;">📜</div>
-          <h3>Rule-Based Layer</h3>
-          <p>Extensive database of known malware signatures and suspicious code patterns. Instantly identifies documented threats and common attack vectors.</p>
-          <ul style="margin-top: 1rem; color: var(--text-secondary); font-size: 0.9rem;">
-            <li>Signature matching</li>
-            <li>Known malware database</li>
-            <li>Blacklist checking</li>
+        <div class="ai-layer ai-layer--rules">
+          <h3>Rule-based (40%)</h3>
+          <p>200+ known threat patterns, dangerous permission combinations, and API abuse indicators.</p>
+          <ul>
+            <li>Signature and pattern matching</li>
+            <li>Permission risk scoring</li>
+            <li>Safety overrides for known-clean packages</li>
           </ul>
         </div>
 
-        <div class="feature-card" style="border-top: 3px solid #39ff14;">
-          <div class="feature-icon" style="background: rgba(57, 255, 20, 0.1); border-color: #39ff14;">🔮</div>
-          <h3>Heuristic Layer</h3>
-          <p>Advanced behavioral heuristics detect zero-day threats and suspicious activities that haven't been catalogued yet. Protects against unknown malware.</p>
-          <ul style="margin-top: 1rem; color: var(--text-secondary); font-size: 0.9rem;">
-            <li>Zero-day detection</li>
-            <li>Suspicious behavior flags</li>
-            <li>Risk prediction</li>
+        <div class="ai-layer ai-layer--heuristic">
+          <h3>Heuristic (20%)</h3>
+          <p>Anomaly and behavioral analysis for zero-day threats not yet in any signature database.</p>
+          <ul>
+            <li>Shannon entropy analysis</li>
+            <li>Obfuscation detection</li>
+            <li>Suspicious API call scoring</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Comparison Table Section -->
-  <section class="features" id="comparison">
+  <!-- Comparison Table -->
+  <section class="section-pad" id="comparison">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Why MobInspect?</span>
-        <h2>Compare with Other Solutions</h2>
-        <p>See how MobInspect stacks up against other mobile security analysis tools</p>
+        <h2>How it compares</h2>
+        <p>MobInspect against other mobile security analysis tools.</p>
       </div>
 
-      <div class="content-card" style="overflow-x: auto;">
-        <table style="width: 100%; min-width: 1000px; border-collapse: collapse;">
+      <div class="comparison-wrap">
+        <table class="comparison-table">
           <thead>
-            <tr style="background: var(--bg-tertiary);">
-              <th style="padding: 1rem; text-align: left; border: 1px solid var(--border-color); font-weight: 600;">Feature</th>
-              <th style="padding: 1rem; text-align: center; border: 1px solid var(--border-color); background: linear-gradient(135deg, rgba(0, 245, 255, 0.1), rgba(178, 75, 243, 0.1));">
-                <span style="color: var(--primary); font-weight: 700;">MobInspect</span>
-              </th>
-              <th style="padding: 1rem; text-align: center; border: 1px solid var(--border-color);">MobSF</th>
-              <th style="padding: 1rem; text-align: center; border: 1px solid var(--border-color);">Androguard</th>
-              <th style="padding: 1rem; text-align: center; border: 1px solid var(--border-color);">APK Analyzer</th>
-              <th style="padding: 1rem; text-align: center; border: 1px solid var(--border-color);">VirusTotal</th>
-              <th style="padding: 1rem; text-align: center; border: 1px solid var(--border-color);">Koodous</th>
+            <tr>
+              <th>Feature</th>
+              <th class="highlight">MobInspect</th>
+              <th>MobSF<small class="th-note">Server</small></th>
+              <th>Androguard<small class="th-note">Python lib</small></th>
+              <th>APK Analyzer<small class="th-note">Android Studio</small></th>
+              <th>VirusTotal<small class="th-note">Cloud</small></th>
+              <th>Koodous<small class="th-note">Cloud</small></th>
             </tr>
           </thead>
-          <tbody style="color: var(--text-secondary);">
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">100% Offline Analysis</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">On-Device ML Detection</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">3-Layer Detection Engine</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Mobile App (Android)</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">No Setup Required</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">No Data Upload Required</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Security Vulnerability Detection</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Certificate Chain Analysis</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center;">Basic</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Tracker Detection</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">SARIF + CSV Export</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Report Comparison</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">CWE/OWASP Mapping</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">OFAC Compliance Check</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Decompilation/Source View</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Non-Technical User Friendly</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center;">Moderate</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Multi-Language UI (7 languages)</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Full Device Batch Scan</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Trusted Apps Vault (SHA-256)</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Hidden Service Detection</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Safe APK Pre-Install Scan</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">OWASP MASVS Compliance</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--danger);">✗</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 500;">Free to Use</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center;">Limited</td>
-              <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); text-align: center; color: var(--success);">✓</td>
-            </tr>
+          <tbody>
+            <tr><td>100% Offline Analysis</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>On-Device ML Detection</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Mobile App (Android)</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td></tr>
+            <tr><td>No Setup Required</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td></tr>
+            <tr><td>No Data Upload Required</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Vulnerability Detection</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td></tr>
+            <tr><td>SARIF + CSV Export</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Full Device Batch Scan</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Non-Technical User Friendly</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td>Moderate</td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td></tr>
+          </tbody>
+          <tbody class="comparison-extra" hidden>
+            <tr><td>3-Layer Detection Engine</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Certificate Chain Analysis</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td>Basic</td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Tracker Detection</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Report Comparison</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>CWE/OWASP Mapping</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>OFAC Compliance Check</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Decompilation/Source View</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Multi-Language UI (7 languages)</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Trusted Apps Vault (SHA-256)</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Hidden Service Detection</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>Safe APK Pre-Install Scan</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
+            <tr><td>OWASP MASVS Compliance</td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="check"><span aria-hidden="true">&#10003;</span><span class="sr-only">Yes</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td><td class="cross"><span aria-hidden="true">&#10007;</span><span class="sr-only">No</span></td></tr>
           </tbody>
         </table>
       </div>
 
-      <div style="margin-top: var(--spacing-md); text-align: center;">
-        <p style="color: var(--text-muted); font-size: 0.9rem;">
-          * Comparison based on publicly available features. MobSF requires Docker/server setup; Androguard requires Python programming; APK Analyzer requires Android Studio; VirusTotal and Koodous require internet and file upload.
-        </p>
-      </div>
+      <button class="comparison-toggle btn btn-secondary" aria-expanded="false" style="margin-top: var(--space-md); display: block; margin-inline: auto;">Show all 21 features</button>
+      <p class="comparison-note">Comparison based on publicly available features. MobSF requires Docker/server setup. Androguard requires Python. APK Analyzer requires Android Studio. VirusTotal and Koodous require internet and file upload.</p>
     </div>
   </section>
 
-  <!-- CTA Section -->
+  <!-- CTA -->
   <section class="cta" id="download">
     <div class="container">
       <div class="cta-box">
         <div class="cta-content">
-          <h2>Ready to Secure Your Device?</h2>
-          <p>Download MobInspect now and experience peace of mind with AI-powered mobile security.</p>
+          <h2>Scan your first APK</h2>
+          <p>Free, offline, no account required. Whether you're checking an APK before installing it or auditing apps for your organization.</p>
 
           <div class="store-buttons">
-            <a href="#" class="store-btn">
+            <a href="https://play.google.com/store/apps/details?id=com.orko.sf.mobinspect" class="store-btn" target="_blank" rel="noopener">
               <div class="store-btn-icon">
-                <svg width="24" height="24" viewBox="0 0 512 512" fill="currentColor">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 512 512" fill="currentColor">
                   <path d="M48 59.49v393a4.33 4.33 0 007.37 3.07L260 256 55.37 56.42A4.33 4.33 0 0048 59.49z" fill="#2196F3"/>
                   <path d="M345.8 174L89.22 32.64l-.16-.09c-4.42-2.4-8.62 3.58-5 7.06L260 256z" fill="#4CAF50"/>
                   <path d="M84.08 472.39c-3.64 3.48.56 9.46 5 7.06l.16-.09L345.8 338 260 256z" fill="#F44336"/>
@@ -734,22 +467,22 @@
                 </svg>
               </div>
               <div class="store-btn-text">
-                <small>GET IT ON</small>
+                <small>Get it on</small>
                 <span>Google Play</span>
               </div>
             </a>
 
-            <a href="#" class="store-btn">
+            <span class="store-btn store-btn--soon" aria-disabled="true">
               <div class="store-btn-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
                 </svg>
               </div>
               <div class="store-btn-text">
-                <small>Download on the</small>
-                <span>App Store</span>
+                <small>Coming to</small>
+                <span>iOS</span>
               </div>
-            </a>
+            </span>
           </div>
         </div>
       </div>
@@ -765,7 +498,7 @@
             <img src="assets/images/logo.png" alt="MobInspect" class="logo-img">
             <span>MobInspect</span>
           </a>
-          <p>Advanced Offline APK Security Analyzer with on-device AI-powered threat detection.</p>
+          <p>Offline APK security analyzer with on-device AI malware detection. No accounts, no telemetry, no data collection.</p>
         </div>
 
         <div class="footer-column">
@@ -802,28 +535,14 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 MobInspect. All rights reserved.</p>
-        <div class="social-links">
-          <a href="#" aria-label="Twitter">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-            </svg>
-          </a>
-          <a href="#" aria-label="GitHub">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-            </svg>
-          </a>
-          <a href="#" aria-label="LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-            </svg>
-          </a>
-        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
+  <a href="#hero" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </a>
+
   <script src="assets/js/main.js"></script>
 </body>
 </html>
